@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">拾言</string>
+    <string name="quick_capture_label">记入拾言</string>
+    <string name="tile_quick_capture">拾言快记</string>
+    <string name="widget_name">拾言 · 倒计时</string>
+    <string name="widget_description">桌面实时查看近期任务倒计时，一键勾选完成或呼出快记</string>
+    <string name="shortcut_capture_short">快速记一句</string>
+    <string name="shortcut_capture_long">快速粘贴或录入待办提醒</string>
+</resources>

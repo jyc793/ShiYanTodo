@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="13dp" />
+            <gradient android:angle="135" android:startColor="@color/as_card_under1d_stroke_a" android:centerColor="@color/as_card_under1d_stroke_b" android:endColor="@color/as_card_under1d_stroke_c" android:type="linear" />
+        </shape>
+    </item>
+    <item android:bottom="2dp" android:left="2dp" android:right="2dp" android:top="2dp">
+        <shape android:shape="rectangle"><corners android:radius="11dp" /><solid android:color="@color/as_widget_card_bg" /></shape>
+    </item>
+    <item android:bottom="2dp" android:left="2dp" android:right="2dp" android:top="2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="11dp" />
+            <gradient android:angle="135" android:startColor="@color/as_card_under1d_glow_a" android:centerColor="#00000000" android:endColor="@color/as_card_under1d_glow_b" android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

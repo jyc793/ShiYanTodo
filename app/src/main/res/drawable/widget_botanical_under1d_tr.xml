@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="38dp"
+    android:height="22dp"
+    android:viewportWidth="38"
+    android:viewportHeight="22">
+    <!-- <1D: 春樱含苞 (Top-Right corner stem, leaves & blooming bud) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M2,3.5 C12,2.5 23,3.5 31.5,9.5 C34,11.5 35.2,14.5 35.5,19"
+        android:strokeColor="#E6FB7185"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.45" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M18,5.0 Q25.5,1.8 31.0,4.5"
+        android:strokeColor="#D90D9488"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.15" />
+    <!-- Jade & gold leaves -->
+    <path
+        android:fillColor="#DE14B8A6"
+        android:pathData="M18,5.0 Q14,1.2 10.5,2.2 Q13.5,5.5 18,5.0 Z"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeWidth="0.45" />
+    <path
+        android:fillColor="#E0F59E0B"
+        android:pathData="M23.5,6.2 Q20.8,9.8 17.5,8.6 Q20.5,5.6 23.5,6.2 Z"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeWidth="0.45" />
+    <path
+        android:fillColor="#E010B981"
+        android:pathData="M31.0,11.5 Q34.8,9.6 35.8,13.0 Q32.5,14.2 31.0,11.5 Z"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeWidth="0.45" />
+    <!-- Glowing rose-gold bud at twig tip -->
+    <path
+        android:fillColor="#55F43F5E"
+        android:pathData="M31.0,4.5 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    <path
+        android:fillColor="#F0E11D48"
+        android:pathData="M29.2,4.4 C30.5,2.0 34.0,2.2 35.4,4.2 C33.8,6.3 30.8,6.5 29.2,4.4 Z"
+        android:strokeColor="#E6FFFFFF"
+        android:strokeWidth="0.45" />
+    <path
+        android:fillColor="#FFFDE047"
+        android:pathData="M32.4,4.3 m-1.1,0 a1.1,1.1 0 1,0 2.2,0 a1.1,1.1 0 1,0 -2.2,0" />
+    <path
+        android:fillColor="#F2FB7185"
+        android:pathData="M34.2,17.2 C32.6,15.5 34.4,13.6 36.2,15.0 C36.5,16.8 35.0,18.0 34.2,17.2 Z" />
+</vector>

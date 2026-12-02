@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <gradient
+                android:angle="135"
+                android:centerColor="#74A78BFA"
+                android:endColor="#78EC4899"
+                android:startColor="#8C38BDF8"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item android:bottom="1dp" android:left="1dp" android:right="1dp" android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="19dp" />
+            <gradient
+                android:angle="135"
+                android:centerColor="#F20D1736"
+                android:endColor="#F21D103A"
+                android:startColor="#F2050B1C"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item android:bottom="1dp" android:left="1dp" android:right="1dp" android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="19dp" />
+            <gradient
+                android:angle="135"
+                android:centerColor="#387C3AED"
+                android:endColor="#36EC4899"
+                android:startColor="#3C0EA5E9"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item android:bottom="1dp" android:left="1dp" android:right="1dp" android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="19dp" />
+            <gradient
+                android:angle="45"
+                android:centerColor="#2214B8A6"
+                android:endColor="#00000000"
+                android:startColor="#2438BDF8"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

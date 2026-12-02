@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="38dp"
+    android:height="22dp"
+    android:viewportWidth="38"
+    android:viewportHeight="22">
+    <!-- 1W: 翠竹风铃 · 碧波垂露 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M2,3.5 C12,2.8 23,3.8 31.5,9.5 C34,11.5 35.2,14.5 35.5,19"
+        android:strokeColor="#E02DD4BF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.4" />
+    <!-- Bamboo Node Joint -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M15,2.0 L15,5.2"
+        android:strokeColor="#E699F6E4"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.35" />
+    <!-- Bamboo Arch + Slender Leaves -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M20,4.8 Q27,1.8 33.5,5.0"
+        android:strokeColor="#E00D9488"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.1" />
+    <path
+        android:fillColor="#E014B8A6"
+        android:pathData="M19.5,4.6 Q15.0,1.2 10.5,2.5 Q14.8,5.4 19.5,4.6 Z"
+        android:strokeColor="#D0FFFFFF"
+        android:strokeWidth="0.45" />
+    <path
+        android:fillColor="#DE0EA5E9"
+        android:pathData="M24.5,6.4 Q20.5,9.2 17.5,8.4 Q21.2,5.6 24.5,6.4 Z"
+        android:strokeColor="#D0FFFFFF"
+        android:strokeWidth="0.45" />
+    <!-- Two Hanging Translucent Sky-Blue Bellflowers -->
+    <path
+        android:fillColor="#EE38BDF8"
+        android:pathData="M28.5,3.5 C30.5,4.2 31.8,6.2 32.0,7.8 Q29.8,7.0 28.5,8.0 C27.2,6.4 27.6,4.5 28.5,3.5 Z"
+        android:strokeColor="#E0FFFFFF"
+        android:strokeWidth="0.45" />
+    <path
+        android:fillColor="#EE7DD3FC"
+        android:pathData="M33.2,5.0 C35.0,5.6 36.0,7.5 36.2,9.0 Q34.2,8.2 33.2,9.1 C32.0,7.6 32.4,5.9 33.2,5.0 Z"
+        android:strokeColor="#E0FFFFFF"
+        android:strokeWidth="0.45" />
+    <!-- Morning Dew Bead -->
+    <path
+        android:fillColor="#FF67E8F9"
+        android:pathData="M34.2,14.5 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0"
+        android:strokeColor="#E6FFFFFF"
+        android:strokeWidth="0.45" />
+</vector>

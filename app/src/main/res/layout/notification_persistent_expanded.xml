@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/notif_e_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:orientation="vertical"
+    android:paddingStart="12dp"
+    android:paddingTop="7dp"
+    android:paddingEnd="12dp"
+    android:paddingBottom="7dp">
+
+    <!-- Row 1 -->
+    <LinearLayout android:id="@+id/notif_e_row_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.8dp" android:paddingBottom="1.8dp">
+        <TextView android:id="@+id/notif_e_rem_glow_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="6dp" android:paddingTop="1dp" android:paddingEnd="6dp" android:paddingBottom="1dp" android:shadowColor="@color/as_notif_glow_shadow_u1d" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="7" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+        <TextView android:id="@+id/notif_e_rem_plain_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="3dp" android:paddingTop="1dp" android:paddingEnd="3dp" android:paddingBottom="1dp" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/notif_e_evt_1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:ellipsize="end" android:includeFontPadding="false" android:singleLine="true" android:textColor="@color/as_notif_board_event" android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Row 2 -->
+    <LinearLayout android:id="@+id/notif_e_row_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.8dp" android:paddingBottom="1.8dp">
+        <TextView android:id="@+id/notif_e_rem_glow_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="6dp" android:paddingTop="1dp" android:paddingEnd="6dp" android:paddingBottom="1dp" android:shadowColor="@color/as_notif_glow_shadow_u1d" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="7" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+        <TextView android:id="@+id/notif_e_rem_plain_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="3dp" android:paddingTop="1dp" android:paddingEnd="3dp" android:paddingBottom="1dp" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/notif_e_evt_2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:ellipsize="end" android:includeFontPadding="false" android:singleLine="true" android:textColor="@color/as_notif_board_event" android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Row 3 -->
+    <LinearLayout android:id="@+id/notif_e_row_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.8dp" android:paddingBottom="1.8dp">
+        <TextView android:id="@+id/notif_e_rem_glow_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="6dp" android:paddingTop="1dp" android:paddingEnd="6dp" android:paddingBottom="1dp" android:shadowColor="@color/as_notif_glow_shadow_u1d" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="7" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+        <TextView android:id="@+id/notif_e_rem_plain_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="3dp" android:paddingTop="1dp" android:paddingEnd="3dp" android:paddingBottom="1dp" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/notif_e_evt_3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:ellipsize="end" android:includeFontPadding="false" android:singleLine="true" android:textColor="@color/as_notif_board_event" android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Row 4 -->
+    <LinearLayout android:id="@+id/notif_e_row_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.8dp" android:paddingBottom="1.8dp">
+        <TextView android:id="@+id/notif_e_rem_glow_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="6dp" android:paddingTop="1dp" android:paddingEnd="6dp" android:paddingBottom="1dp" android:shadowColor="@color/as_notif_glow_shadow_u1d" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="7" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+        <TextView android:id="@+id/notif_e_rem_plain_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="3dp" android:paddingTop="1dp" android:paddingEnd="3dp" android:paddingBottom="1dp" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/notif_e_evt_4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:ellipsize="end" android:includeFontPadding="false" android:singleLine="true" android:textColor="@color/as_notif_board_event" android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Row 5 -->
+    <LinearLayout android:id="@+id/notif_e_row_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.8dp" android:paddingBottom="1.8dp">
+        <TextView android:id="@+id/notif_e_rem_glow_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="6dp" android:paddingTop="1dp" android:paddingEnd="6dp" android:paddingBottom="1dp" android:shadowColor="@color/as_notif_glow_shadow_u1d" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="7" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+        <TextView android:id="@+id/notif_e_rem_plain_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="3dp" android:paddingTop="1dp" android:paddingEnd="3dp" android:paddingBottom="1dp" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/notif_e_evt_5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:ellipsize="end" android:includeFontPadding="false" android:singleLine="true" android:textColor="@color/as_notif_board_event" android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Row 6 -->
+    <LinearLayout android:id="@+id/notif_e_row_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.8dp" android:paddingBottom="1.8dp">
+        <TextView android:id="@+id/notif_e_rem_glow_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="6dp" android:paddingTop="1dp" android:paddingEnd="6dp" android:paddingBottom="1dp" android:shadowColor="@color/as_notif_glow_shadow_u1d" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="7" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+        <TextView android:id="@+id/notif_e_rem_plain_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="3dp" android:paddingTop="1dp" android:paddingEnd="3dp" android:paddingBottom="1dp" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/notif_e_evt_6" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:ellipsize="end" android:includeFontPadding="false" android:singleLine="true" android:textColor="@color/as_notif_board_event" android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Row 7 -->
+    <LinearLayout android:id="@+id/notif_e_row_7" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.8dp" android:paddingBottom="1.8dp">
+        <TextView android:id="@+id/notif_e_rem_glow_7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="6dp" android:paddingTop="1dp" android:paddingEnd="6dp" android:paddingBottom="1dp" android:shadowColor="@color/as_notif_glow_shadow_u1d" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="7" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+        <TextView android:id="@+id/notif_e_rem_plain_7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="3dp" android:paddingTop="1dp" android:paddingEnd="3dp" android:paddingBottom="1dp" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/notif_e_evt_7" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:ellipsize="end" android:includeFontPadding="false" android:singleLine="true" android:textColor="@color/as_notif_board_event" android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Row 8 -->
+    <LinearLayout android:id="@+id/notif_e_row_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.8dp" android:paddingBottom="1.8dp">
+        <TextView android:id="@+id/notif_e_rem_glow_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="6dp" android:paddingTop="1dp" android:paddingEnd="6dp" android:paddingBottom="1dp" android:shadowColor="@color/as_notif_glow_shadow_u1d" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="7" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+        <TextView android:id="@+id/notif_e_rem_plain_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="3dp" android:paddingTop="1dp" android:paddingEnd="3dp" android:paddingBottom="1dp" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/notif_e_evt_8" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:ellipsize="end" android:includeFontPadding="false" android:singleLine="true" android:textColor="@color/as_notif_board_event" android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Row 9 -->
+    <LinearLayout android:id="@+id/notif_e_row_9" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.8dp" android:paddingBottom="1.8dp">
+        <TextView android:id="@+id/notif_e_rem_glow_9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="6dp" android:paddingTop="1dp" android:paddingEnd="6dp" android:paddingBottom="1dp" android:shadowColor="@color/as_notif_glow_shadow_u1d" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="7" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+        <TextView android:id="@+id/notif_e_rem_plain_9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="3dp" android:paddingTop="1dp" android:paddingEnd="3dp" android:paddingBottom="1dp" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/notif_e_evt_9" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:ellipsize="end" android:includeFontPadding="false" android:singleLine="true" android:textColor="@color/as_notif_board_event" android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Row 10 -->
+    <LinearLayout android:id="@+id/notif_e_row_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.8dp" android:paddingBottom="1.8dp">
+        <TextView android:id="@+id/notif_e_rem_glow_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="6dp" android:paddingTop="1dp" android:paddingEnd="6dp" android:paddingBottom="1dp" android:shadowColor="@color/as_notif_glow_shadow_u1d" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="7" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+        <TextView android:id="@+id/notif_e_rem_plain_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:maxLines="1" android:paddingStart="3dp" android:paddingTop="1dp" android:paddingEnd="3dp" android:paddingBottom="1dp" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/notif_e_evt_10" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:ellipsize="end" android:includeFontPadding="false" android:singleLine="true" android:textColor="@color/as_notif_board_event" android:textSize="11sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/notif_e_more"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:includeFontPadding="false"
+        android:paddingTop="2dp"
+        android:textColor="@color/as_notif_board_more"
+        android:textSize="10.5sp"
+        android:visibility="gone" />
+
+</LinearLayout>

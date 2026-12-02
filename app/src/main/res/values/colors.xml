@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aurora Glass Widget (Light — matches enhanced AuroraShaderBackground) -->
+    <color name="as_widget_shell_bg">#F2DCEEFF</color>
+    <color name="as_widget_shell_glow_a">#4067E8F9</color>
+    <color name="as_widget_shell_glow_b">#2EC084FC</color>
+    <color name="as_widget_shell_glow_c">#346EE7B7</color>
+    <color name="as_widget_shell_stroke_a">#FFFFFFFF</color>
+    <color name="as_widget_shell_stroke_b">#8A0284C7</color>
+    <color name="as_widget_shell_stroke_c">#7A6366F1</color>
+
+    <color name="as_widget_card_bg">#F0FFFFFF</color>
+    <color name="as_card_overdue_tint">#1CE11D48</color>
+    <color name="as_card_overdue_stroke_a">#CCE11D48</color>
+    <color name="as_card_overdue_stroke_b">#B8DB2777</color>
+    <color name="as_card_overdue_stroke_c">#A89333EA</color>
+
+    <color name="as_card_critical_tint">#18D97706</color>
+    <color name="as_card_critical_stroke_a">#CCD97706</color>
+    <color name="as_card_critical_stroke_b">#B8EA580C</color>
+    <color name="as_card_critical_stroke_c">#A8E11D48</color>
+
+    <color name="as_card_soon_tint">#140EA5E9</color>
+    <color name="as_card_soon_stroke_a">#C80D9488</color>
+    <color name="as_card_soon_stroke_b">#B80284C7</color>
+    <color name="as_card_soon_stroke_c">#A806B6D4</color>
+
+    <color name="as_card_upcoming_tint">#12059669</color>
+    <color name="as_card_upcoming_stroke_a">#99059669</color>
+    <color name="as_card_upcoming_stroke_b">#880D9488</color>
+    <color name="as_card_upcoming_stroke_c">#880284C7</color>
+
+    <color name="as_card_unscheduled_tint">#1064748B</color>
+    <color name="as_card_unscheduled_stroke_a">#7564748B</color>
+    <color name="as_card_unscheduled_stroke_b">#58475569</color>
+    <color name="as_card_unscheduled_stroke_c">#666366F1</color>
+
+    <!-- Widget DDL Tier Highlight Tokens (Light) -->
+    <color name="as_card_under1d_stroke_a">#FFEA580C</color>
+    <color name="as_card_under1d_stroke_b">#FFE11D48</color>
+    <color name="as_card_under1d_stroke_c">#FFF59E0B</color>
+    <color name="as_card_under1d_glow_a">#28EA580C</color>
+    <color name="as_card_under1d_glow_b">#1CE11D48</color>
+
+    <color name="as_card_within3d_stroke_a">#FFD97706</color>
+    <color name="as_card_within3d_stroke_b">#FFEA580C</color>
+    <color name="as_card_within3d_stroke_c">#B89333EA</color>
+    <color name="as_card_within3d_glow_a">#1AD97706</color>
+    <color name="as_card_within3d_glow_b">#129333EA</color>
+
+    <color name="as_card_within2w_tint">#146366F1</color>
+    <color name="as_card_within2w_stroke_a">#996366F1</color>
+    <color name="as_card_within2w_stroke_b">#887C3AED</color>
+    <color name="as_card_within2w_stroke_c">#88C026D3</color>
+
+    <!-- Notification Shade Aurora Theme (Light) -->
+    <color name="as_notif_card_bg">#F5F7FCFF</color>
+    <color name="as_notif_subbox_bg">#120284C7</color>
+    <color name="as_notif_subbox_stroke">#280284C7</color>
+    <color name="as_notif_chip_bg">#120F172A</color>
+    <color name="as_notif_divider">#180F172A</color>
+    <color name="as_notif_text_primary">#FF0F172A</color>
+    <color name="as_notif_text_secondary">#FF334155</color>
+    <color name="as_notif_text_muted">#FF475569</color>
+    <color name="as_notif_accent_primary">#FF0284C7</color>
+    <color name="as_notif_accent_secondary">#FF6366F1</color>
+    <color name="as_notif_overdue">#FFE11D48</color>
+    <color name="as_notif_critical">#FFD97706</color>
+    <color name="as_notif_soon">#FF0284C7</color>
+    <color name="as_notif_upcoming">#FF059669</color>
+    <color name="as_notif_unscheduled">#FF475569</color>
+
+    <!-- Single High-Density Persistent Board (Light) -->
+    <color name="as_notif_board_event">#FF1E293B</color>
+    <color name="as_notif_board_more">#FF64748B</color>
+    <color name="as_notif_board_rem_u1d">#FFDC2626</color>
+    <color name="as_notif_board_rem_u3d">#FFE11D48</color>
+    <color name="as_notif_board_rem_u1w">#FFD97706</color>
+    <color name="as_notif_board_rem_u2w">#FF4F46E5</color>
+    <color name="as_notif_board_rem_calm">#FF64748B</color>
+    <color name="as_notif_glow_shadow_u1d">#B8F87171</color>
+    <color name="as_notif_glow_shadow_u3d">#80FB7185</color>
+</resources>

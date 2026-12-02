@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_capture"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_capture"
+        android:shortcutShortLabel="@string/shortcut_capture_short"
+        android:shortcutLongLabel="@string/shortcut_capture_long">
+        <intent
+            android:action="com.asentence.todo.ACTION_QUICK_CAPTURE"
+            android:targetPackage="com.asentence.todo"
+            android:targetClass="com.asentence.todo.ui.capture.QuickCaptureActivity" />
+    </shortcut>
+</shortcuts>
