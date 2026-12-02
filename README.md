@@ -1,23 +1,55 @@
 # 拾言（ShiYanTodo）
 
-纯离线、无 AI 的 Android 原生待办与 DDL 快记工具（Kotlin + Jetpack Compose + Material 3 + Glance）。
+> 一款**纯离线、无需联网、无 AI** 的 Android 原生待办与 DDL（截止日期）快记工具。
 
-## 核心特性
-- **秒开快记与离线解析**：本地规则引擎（`LocalMessageParser`）自动识别中文/数字日期、相对时间、截止线索、重复周期与时间段，并支持常见输入纠错。
-- **DDL 倒计时与分级视觉**：按剩余时间区分逾期、`1 天内`、`3 天内`、`1 周内`、`2 周内` 与远期任务，主页卡片与桌面 Glance 微件样式同步联动。
-- **分级提醒策略**：提前强提醒（全屏闹钟）、常规实时倒计时通知与考场静音截止提醒（`CHANNEL_SILENT_DEADLINE`）分离，避免截止瞬间误响铃。
-- **桌面微件与快捷方式**：支持 Glance 桌面微件、快捷设置磁贴（`QuickCaptureTileService`）与独立快记弹窗（`QuickCaptureActivity`）。
+面向群通知、课程作业、考试报名与日常琐事等场景：输入或粘贴一句话即可在本地自动提取截止时间、生成分级倒计时，并在桌面微件与通知栏中保持同步。
 
-## 技术栈
-- **Android SDK**：`minSdk = 33`，`targetSdk = 35`，`compileSdk = 36`
-- **语言与构建**：Kotlin `2.3.21`、AGP `8.13.2`、Gradle Wrapper
-- **UI 与架构**：Jetpack Compose、Material 3、Jetpack Glance、Room、DataStore Preferences
+---
 
-## 本地构建与测试
+## 核心功能
+
+### 1. 秒开快记与离线时间解析
+- **极速输入体验**：主页点击「记一句」即刻拉起输入法；同时提供系统快捷设置磁贴（`QuickCaptureTileService`）与独立快记弹窗（`QuickCaptureActivity`）。
+- **纯本地自然语言识别（`LocalMessageParser`）**：
+  - 识别常见中文/数字日期、相对时间（如 `1个半小时后`、`两周内`、`3天内`）、英语时段与星期简写、`24:00` / `今晚12点` 等表达。
+  - 区分**截止时间区间**（如 `12月1日至12月5日填报` 取结束点）与**日程区间**（如 `14:00-16:00开会` 取开始点），并对“今天”未指定具体钟点的时间自动顺延。
+  - **非破坏式输入纠错**：自动兼容误输入标点（如 `8.30`、`8；30`）与常见同音错字（如 `典`/`拌`/`可`），只做解析纠偏，不改写输入框原文与光标。
+- **长文本与原文阅读**：支持双击卡片或点击展开独立原文阅读弹窗（`RawContentReaderDialog`），完整保留原始通知内容与链接。
+
+### 2. 分级倒计时与桌面小组件
+- **时间紧迫度分级**：自动按剩余时间划分 **已逾期 / 1 天内 / 3 天内 / 1 周内 / 2 周内 / 远期 / 未定时**，时间跨越阈值时列表分组、卡片视觉与通知栏状态自动同步更新。
+- **Jetpack Glance 桌面微件**：与主页卡片统一的边框与配色风格，支持在桌面直接查看倒计时、一键添加或标记完成。
+- **统一二次确认**：主页与桌面微件中的完成、删除操作均配备统一玻璃态确认弹窗（`UnifiedGlassConfirmDialog`），避免误操作。
+
+### 3. 安全分级的提醒策略（考场 / 课堂静音友好）
+- **提前强闹钟提醒**：仅在 DDL 任务的**提前提醒节点**且主动开启强闹钟时触发全屏闹钟提醒（`FullScreenAlarmActivity`）。
+- **实时倒计时通知**：常规提前提醒使用系统原生 `Chronometer` 实时刷新剩余时间。
+- **截止时刻自动静音**：到达截止瞬间与逾期提醒强制降级为静音通知通道（`CHANNEL_SILENT_DEADLINE`，无铃声、无震动），避免在考场、课堂或会议现场突然响铃。
+
+---
+
+## 下载与安装
+
+- **系统要求**：Android 13（API 33）及以上
+- **直接安装**：前往仓库右侧 [**Releases**](https://github.com/jyc793/ShiYanTodo/releases) 页面下载最新 `.apk` 安装包即可使用。
+  > 说明：当前发布的 `v1.0.0` 安装包为通用调试签名构建，如需开启精确闹钟与常驻看板等系统能力，可在应用内「设置」页按引导一键跳转授权。
+
+---
+
+## 技术栈与本地构建
+
+- **包名**：`com.asentence.todo`
+- **SDK 配置**：`minSdk = 33`，`targetSdk = 35`，`compileSdk = 36`
+- **语言与工具**：Kotlin `2.3.21`、AGP `8.13.2`、Gradle Wrapper
+- **主要框架**：Jetpack Compose、Material 3、Jetpack Glance、Room、DataStore Preferences
+
 ```bash
 # 运行本地单元测试
 ./gradlew testDebugUnitTest
 
 # 构建 Debug APK
 ./gradlew assembleDebug
+
+# 构建 Release APK
+./gradlew assembleRelease
 ```
